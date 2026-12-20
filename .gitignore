@@ -1,0 +1,12 @@
+# Временные файлы
+*.tmp
+*.bak
+*.log
+
+# Локальные базы 1С
+*.1CD
+*.1cd
+
+# Системные файлы macOS и Windows
+.DS_Store
+Thumbs.db
